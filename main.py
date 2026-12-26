@@ -3,8 +3,8 @@
 import os
 
 TEXT = (
-    "dad i got the job, the one in jakarta i told you about before we "
-    "stopped talking, and you're still the first person i wanted to tell."
+    "dad i got the job in jakarta, the one i told you about before we "
+    "stopped talking, and you're still the first person i want to tell."
 )
 
 
